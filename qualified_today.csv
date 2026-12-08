@@ -1,441 +1,438 @@
 symbol,name,cap,close,score
-AARTIDRUGS,Aarti Drugs Limited,Microcap,497.9,6
-AARTIPHARM,Aarti Pharmalabs Limited,Microcap,1070.7,6
-ABDL,Allied Blenders and Distillers Limited,Smallcap,898.1,6
-ABINFRA,A B INFRABUILD LIMITED,Microcap,13.77,6
-ACE,Action Construction Equipments Ltd.,Smallcap,1322.2,6
-ACUTAAS,ACUTAAS CHEMICALS LIMITED,Smallcap,4190.0,6
-ADOR,Ador Welding Ltd.,Microcap,1461.2,6
-AEGISLOG,Aegis Logistics Ltd.,Smallcap,1372.4,6
-AEGISVOPAK,AEGIS VOPAK TERMINALS LIMITED,Smallcap,301.25,6
-AEQUS,Aequs Limited,Microcap,244.43,6
-AEROENTER,AEROFLEX ENTERPRISES LIMITED,Microcap,130.02,6
-AEROFLEX,Aeroflex Industries Limited,Microcap,509.0,6
-AETHER,Aether Industries Limited,Microcap,1934.6,6
-AGIIL,AGI Infra Limited,Microcap,325.3,6
-AHCL,ANLON HEALTHCARE LIMITED,Microcap,28.86,6
-AKUMS,Akums Drugs and Pharmaceuticals Limited,Microcap,818.3,6
-ALICON,Alicon Castalloy Limited,Microcap,1019.6,6
-ANANDRATHI,Anand Rathi Wealth Limited,Smallcap,2425.0,6
-ANGELONE,ANGEL ONE LIMITED,Smallcap,393.5,6
-ANTHEM,Anthem Biosciences Limited,Midcap,1021.1,6
-ANURAS,Anupam Rasayan India Limited,Smallcap,1375.1,6
-APARINDS,Apar Industries Ltd,Midcap,15701.0,6
-APLLTD,ALEMBIC PHARMACEUTICALS LIMITED,Smallcap,1035.7,6
-APOLLO,Apollo Micro Systems Limited,Microcap,454.8,6
-ARFIN,Arfin India Limited,Microcap,109.03,6
-ARTEMISMED,Artemis Medicare Services Limited,Microcap,329.5,6
-ARVSMART,Arvind SmartSpaces Limited,Microcap,700.05,6
-ASTERDM,Aster DM Healthcare Limited,Smallcap,772.95,6
-ASTRAMICRO,Astra Microwave Products Ltd.,Microcap,1748.3,6
-ATHERENERG,Ather Energy Limited,Smallcap,1978.0,6
-AUROPHARMA,Aurobindo Pharma Ltd.,Midcap,1878.4,6
-AVADHSUGAR,AVADH SUGAR & ENERGY LIMITED,Microcap,912.05,6
-AVALON,Avalon Technologies Limited,Microcap,2017.9,6
-AVANTEL,Avantel Limited,Microcap,160.37,6
-AVTNPL,AVT Natural Products Ltd.,Microcap,105.28,6
-AXISCADES,AXISCADES TECHNOLOGIES LIMITED,Microcap,1924.6,6
-AZAD,Azad Engineering Limited,Microcap,2590.9,6
-BALRAMCHIN,Balrampur Chini Mills Ltd.,Microcap,674.3,6
-BBOX,BLACK BOX LIMITED,Microcap,944.35,6
-BEML,BEML Ltd,Smallcap,2374.0,6
-BGRENERGY,BGR ENERGY SYSTEMS LIMITED,Microcap,305.55,6
-BHARATSE,Bharat Seats Ltd,Microcap,219.03,6
-BHEL,Bharat Heavy Electricals Ltd.,Midcap,445.8,6
-BLUESTARCO,Blue Star Ltd,Midcap,1760.0,6
-BOROLTD,Borosil Limited,Microcap,321.2,6
-BOSCH-HCIL,BOSCH HOME COMFORT INDIA LIMITED,Microcap,1757.4,6
-BSE,BSE Ltd.,Midcap,4078.6,6
-CANTABIL,CANTABIL RETAIL INDIA LIMITED,Microcap,267.03,6
-CEATLTD,Ceat Ltd.,Smallcap,3562.8,6
-CEIGALL,Ceigall India Limited,Microcap,384.1,6
-CENTUM,Centum Electronics Ltd,Microcap,4262.6,6
-CHALET,Chalet Hotels Limited,Smallcap,893.15,6
-CHOICEIN,Choice International Ltd,Smallcap,771.7,6
-CPPLUS,Aditya Infotech Limited,Smallcap,4329.9,6
-CRAFTSMAN,Craftsman Automation Limited,Smallcap,12368.0,6
-CUPID,Cupid Limited,Microcap,429.15,6
-CYIENT,Cyient Limited,Smallcap,1320.4,6
-CYIENTDLM,Cyient DLM Limited,Microcap,879.25,6
-DALMIASUG,Dalmia Bharat Sugar and Industries Ltd,Microcap,506.55,6
-DATAPATTNS,Data Patterns (India) Limited,Smallcap,4425.0,6
-DBOL,Dhampur Bio Organics Limited,Microcap,156.95,6
-DEEPAKFERT,Deepak Fertilizers &Petrochemicals,Smallcap,1512.8,6
-DELHIVERY,Delhivery Limited,Smallcap,460.7,6
-DHAMPURSUG,Dhampur Sugar Mills Ltd.,Microcap,194.32,6
-DHANBANK,Dhanlaxmi Bank Limited,Microcap,41.9,6
-DIACABS,Diamond Power Infrastructure Limited,Microcap,364.0,6
-DIFFNKG,Diffusion Engineers Limited,Microcap,442.75,6
-DIXON,Dixon Technologies (India) Limited,Midcap,13200.0,6
-DOLPHIN,Dolphin Offshore Enterprises (India) ltd.,Microcap,647.55,6
-DWARKESH,Dwarikesh Sugar Industries Ltd.,Microcap,49.25,6
-DYNAMATECH,Dynamatic Technologies Ltd.,Microcap,14879.0,6
-EIHOTEL,EIH Ltd,Smallcap,359.0,6
-EIMCOELECO,EIMCO Elecon India Ltd.,Microcap,2777.7,6
-ENGINERSIN,Engineers India Ltd.,Microcap,310.45,6
-ETHOSLTD,ETHOS LIMITED,Microcap,2792.8,6
-FINEORG,Fine Organic Industries Limited,Smallcap,5989.5,6
-FLUOROCHEM,Gujarat Fluorochemicals Limited,Midcap,4981.9,6
-FORCEMOT,Force Motors Limited,Smallcap,22920.0,6
-FORTIS,Fortis Healthcare Ltd,Midcap,872.75,6
-FOSECOIND,Foseco India Ltd,Microcap,6189.5,6
-FSL,Firstsource Solutions Ltd.,Smallcap,287.65,6
-GALAXYSURF,Galaxy Surfactants Limited,Microcap,2231.5,6
-GCSL,Gretex Corporate Services Limited,Microcap,868.55,6
-GEOJITFSL,Geojit Financial Services Limited,Microcap,78.74,6
-GESHIP,Great Eastern Shipping Co. Ltd.,Smallcap,1647.0,6
-GFLLIMITED,GFL LIMITED,Microcap,64.04,6
-GHCLTEXTIL,GHCL Textiles Limited,Microcap,152.9,6
-GLAND,Gland Pharma Limited,Smallcap,3471.8,6
-GLAXO,GlaxoSmithkline Pharmaceuticals Ltd.,Midcap,2980.1,6
-GLENMARK,Glenmark Pharmaceuticals ltd,Midcap,2932.0,6
-GMMPFAUDLR,GMM Pfaudler Ltd.,Microcap,1510.7,6
-GNA,G N A Axles Limited,Microcap,556.65,6
-GOKEX,Gokaldas Exports Ltd,Microcap,795.0,6
-GRANULES,Granules India Ltd.,Smallcap,828.85,6
-GRAPHITE,Graphite India Ltd.,Microcap,834.4,6
-GREAVESCOT,Greaves Cotton Ltd.,Microcap,347.8,6
-GROWW,Billionbrains Garage Ventures Limited,Midcap,229.57,6
-GVT&D,GE Vernova T&D India Limited,Midcap,4395.0,6
-HAPPYFORGE,Happy Forgings Limited,Microcap,1904.0,6
-HATSUN,Hatsun Agro Products Ltd.,Smallcap,1137.2,6
-HCG,HealthCare Global Enterprises Limited,Microcap,645.6,6
-HILINFRA,Highway Infrastructure Limited,Microcap,87.94,6
-HMAAGRO,HMA Agro Industries Limited,Microcap,44.05,6
-HNDFDS,Hindustan Foods Ltd.,Microcap,569.65,6
-HONASA,Honasa Consumer Limited,Microcap,548.0,6
-HTMEDIA,HT Media Ltd,Microcap,24.26,6
-HUBTOWN,Hubtown Limited,Microcap,242.94,6
-HUHTAMAKI,HUHTAMAKI INDIA LIMITED,Microcap,232.63,6
-ICIL,Indo Count Industries Ltd,Microcap,678.8,6
-IDEAFORGE,IDEAFORGE TECHNOLOGY LIMITED,Microcap,880.15,6
+360ONE,360 ONE WAM LIMITED,Midcap,1220.0,6
+AARTIPHARM,Aarti Pharmalabs Limited,Microcap,1119.5,6
+ABCAPITAL,Aditya Birla Capital Ltd,Midcap,421.0,6
+ABDL,Allied Blenders and Distillers Limited,Smallcap,876.1,6
+ABINFRA,A B INFRABUILD LIMITED,Microcap,13.96,6
+ACE,Action Construction Equipments Ltd.,Smallcap,1320.7,6
+ACUTAAS,ACUTAAS CHEMICALS LIMITED,Smallcap,4179.9,6
+ADOR,Ador Welding Ltd.,Microcap,1457.9,6
+AEGISLOG,Aegis Logistics Ltd.,Smallcap,1399.5,6
+AEGISVOPAK,AEGIS VOPAK TERMINALS LIMITED,Smallcap,301.3,6
+AEQUS,Aequs Limited,Microcap,242.29,6
+AEROENTER,AEROFLEX ENTERPRISES LIMITED,Microcap,130.31,6
+AEROFLEX,Aeroflex Industries Limited,Microcap,505.5,6
+AETHER,Aether Industries Limited,Microcap,1871.8,6
+AGIIL,AGI Infra Limited,Microcap,322.5,6
+AHCL,ANLON HEALTHCARE LIMITED,Microcap,28.14,6
+AIIL,Authum Investment & Infrastructure Limited,Midcap,557.15,6
+AKUMS,Akums Drugs and Pharmaceuticals Limited,Microcap,850.9,6
+ANANDRATHI,Anand Rathi Wealth Limited,Smallcap,2436.0,6
+ANDHRSUGAR,The Andhra Sugars Ltd.,Microcap,86.87,6
+ANGELONE,ANGEL ONE LIMITED,Smallcap,389.45,6
+ANTHEM,Anthem Biosciences Limited,Midcap,1042.4,6
+ANURAS,Anupam Rasayan India Limited,Smallcap,1386.5,6
+APARINDS,Apar Industries Ltd,Midcap,15567.0,6
+APLLTD,ALEMBIC PHARMACEUTICALS LIMITED,Smallcap,1033.2,6
+APOLLO,Apollo Micro Systems Limited,Microcap,447.55,6
+ARFIN,Arfin India Limited,Microcap,113.82,6
+ARTEMISMED,Artemis Medicare Services Limited,Microcap,338.6,6
+ARVSMART,Arvind SmartSpaces Limited,Microcap,695.1,6
+ASTERDM,Aster DM Healthcare Limited,Smallcap,771.95,6
+ASTRAMICRO,Astra Microwave Products Ltd.,Microcap,1727.5,6
+AUROPHARMA,Aurobindo Pharma Ltd.,Midcap,1901.6,6
+AURUM,Aurum PropTech Limited,Microcap,221.15,6
+AVADHSUGAR,AVADH SUGAR & ENERGY LIMITED,Microcap,932.25,6
+AVTNPL,AVT Natural Products Ltd.,Microcap,106.6,6
+AZAD,Azad Engineering Limited,Microcap,2602.5,6
+BALKRISIND,Balkrishna Industries Ltd.,Midcap,2356.7,6
+BALRAMCHIN,Balrampur Chini Mills Ltd.,Microcap,697.2,6
+BANCOINDIA,Banco Products (India) Ltd.,Microcap,702.7,6
+BANKINDIA,Bank of India,Midcap,168.59,6
+BELRISE,BELRISE INDUSTRIES LIMITED,Smallcap,242.64,6
+BEML,BEML Ltd,Smallcap,2355.6,6
+BGRENERGY,BGR ENERGY SYSTEMS LIMITED,Microcap,316.2,6
+BHARATSE,Bharat Seats Ltd,Microcap,219.68,6
+BIL,Bhartiya International Ltd.,Microcap,1038.5,6
+BLUESTARCO,Blue Star Ltd,Midcap,1763.0,6
+BLUSPRING,Bluspring Enterprises Limited,Microcap,150.85,6
+BOROLTD,Borosil Limited,Microcap,320.0,6
+BSE,BSE Ltd.,Midcap,4121.4,6
+CANTABIL,CANTABIL RETAIL INDIA LIMITED,Microcap,276.91,6
+CARRARO,CARRARO INDIA LIMITED,Microcap,572.9,6
+CENTUM,Centum Electronics Ltd,Microcap,4184.8,6
+CHALET,Chalet Hotels Limited,Smallcap,886.85,6
+CHOICEIN,Choice International Ltd,Smallcap,771.8,6
+CNL,CREATIVE NEWTECH LIMITED,Microcap,1369.7,6
+COFORGE,COFORGE LIMITED,Midcap,2122.0,6
+CONSOFINVT,Consolidated Finvest & Holdings Ltd.,Microcap,321.15,6
+CORONA,Corona Remedies Limited,Microcap,2364.6,6
+CRAFTSMAN,Craftsman Automation Limited,Smallcap,12164.0,6
+CUPID,Cupid Limited,Microcap,439.9,6
+CYIENT,Cyient Limited,Smallcap,1332.1,6
+DALMIASUG,Dalmia Bharat Sugar and Industries Ltd,Microcap,524.15,6
+DATAPATTNS,Data Patterns (India) Limited,Smallcap,4409.9,6
+DBOL,Dhampur Bio Organics Limited,Microcap,160.48,6
+DEEPAKFERT,Deepak Fertilizers &Petrochemicals,Smallcap,1521.5,6
+DHAMPURSUG,Dhampur Sugar Mills Ltd.,Microcap,197.25,6
+DHANBANK,Dhanlaxmi Bank Limited,Microcap,42.35,6
+DIACABS,Diamond Power Infrastructure Limited,Microcap,381.95,6
+DIFFNKG,Diffusion Engineers Limited,Microcap,447.75,6
+DOLPHIN,Dolphin Offshore Enterprises (India) ltd.,Microcap,645.1,6
+DPABHUSHAN,D P ABHUSHAN LIMITED,Microcap,1886.2,6
+DSSL,Dynacons Systems & Solutions Ltd.,Microcap,1130.9,6
+DWARKESH,Dwarikesh Sugar Industries Ltd.,Microcap,50.13,6
+DYNAMATECH,Dynamatic Technologies Ltd.,Microcap,14707.0,6
+EIMCOELECO,EIMCO Elecon India Ltd.,Microcap,2877.8,6
+ESAFSFB,ESAF Small Finance Bank Ltd,Microcap,42.79,6
+ETHOSLTD,ETHOS LIMITED,Microcap,2787.8,6
+FINEORG,Fine Organic Industries Limited,Smallcap,6109.0,6
+FLUOROCHEM,Gujarat Fluorochemicals Limited,Midcap,5180.3,6
+FORCEMOT,Force Motors Limited,Smallcap,22945.0,6
+FSL,Firstsource Solutions Ltd.,Smallcap,292.25,6
+GALAXYSURF,Galaxy Surfactants Limited,Microcap,2234.0,6
+GCSL,Gretex Corporate Services Limited,Microcap,871.4,6
+GEECEE,GeeCee Ventures Limited,Microcap,359.45,6
+GEOJITFSL,Geojit Financial Services Limited,Microcap,81.63,6
+GESHIP,Great Eastern Shipping Co. Ltd.,Smallcap,1683.7,6
+GFLLIMITED,GFL LIMITED,Microcap,63.71,6
+GLAXO,GlaxoSmithkline Pharmaceuticals Ltd.,Midcap,2913.3,6
+GLENMARK,Glenmark Pharmaceuticals ltd,Midcap,3015.6,6
+GMMPFAUDLR,GMM Pfaudler Ltd.,Microcap,1439.4,6
+GRAPHITE,Graphite India Ltd.,Microcap,826.25,6
+GREAVESCOT,Greaves Cotton Ltd.,Microcap,345.15,6
+GROWW,Billionbrains Garage Ventures Limited,Midcap,241.09,6
+HAPPYFORGE,Happy Forgings Limited,Microcap,1911.7,6
+HATSUN,Hatsun Agro Products Ltd.,Smallcap,1140.1,6
+HCG,HealthCare Global Enterprises Limited,Microcap,635.55,6
+HILINFRA,Highway Infrastructure Limited,Microcap,88.31,6
+HMAAGRO,HMA Agro Industries Limited,Microcap,43.67,6
+HONASA,Honasa Consumer Limited,Microcap,554.7,6
+HTMEDIA,HT Media Ltd,Microcap,24.3,6
+HUBTOWN,Hubtown Limited,Microcap,231.72,6
+ICIL,Indo Count Industries Ltd,Microcap,681.5,6
+IDEAFORGE,IDEAFORGE TECHNOLOGY LIMITED,Microcap,892.95,6
 IGIL,International Gemmological Institute India Limited,Smallcap,500.15,6
-IIFLCAPS,IIFL CAPITAL SERVICES LIMITED,Microcap,347.2,6
-IMPAL,INDIA MOTOR PARTS & ACCESSORIES LTD,Microcap,1084.2,6
-INDGN,Indegene Limited,Smallcap,684.6,6
-INDNIPPON,India Nippon Electricals Ltd,Microcap,1238.6,6
-INOXINDIA,INOX India Limited,Microcap,2240.6,6
-ITCHOTELS,ITC Hotels Limited,Midcap,198.74,6
-ITDC,India Tourism Development Corporati,Microcap,670.55,6
-JASH,Jash Engineering Ltd.,Microcap,541.05,6
-JAYAGROGN,Jayant Agro-Organics Limited.,Microcap,233.44,6
-JAYBARMARU,Jay Bharat Maruti Ltd.,Microcap,136.17,6
-JAYKAY,Jaykay Enterprises Limited,Microcap,195.4,6
-JAYNECOIND,Jayaswal Neco Industries Ltd,Microcap,92.48,6
-JLHL,Jupiter Life Line Hospitals Limited,Microcap,328.45,6
-JSWINFRA,JSW Infrastructure Limited,Midcap,352.1,6
-JYOTICNC,Jyoti CNC Automation Limited,Smallcap,1122.3,6
-KABRAEXTRU,Kabra Extrusion Technik Ltd,Microcap,801.0,6
-KAJARIACER,Kajaria Ceramics Ltd,Smallcap,1249.1,6
-KALYANKJIL,Kalyan Jewellers India Limited,Midcap,690.0,6
-KAPSTON,Kapston Services Ltd.,Microcap,602.55,6
-KAYA,Kaya Limited,Microcap,331.95,6
-KDDL,KDDL Ltd,Microcap,4830.2,6
-KECL,KIRLOSKAR ELECTRIC COMPANY LTD.,Microcap,125.48,6
-KIMS,Krishna Institute of Medical Sciences Limited,Smallcap,781.8,6
-KITEX,Kitex Garmenets Ltd.,Microcap,183.9,6
-KMEW,Knowledge Marine & Engineering Works Limited,Microcap,728.15,6
-KOLTEPATIL,Kolte-Patil Developers Ltd,Microcap,450.5,6
-KOPRAN,Kopran Ltd.,Microcap,290.85,6
-KPRMILL,K.P.R. Mill Ltd.,Midcap,1217.3,6
-KRISHNADEF,Krishna Defence and Allied Industries Ltd.,Microcap,1432.2,6
-KRONOX,KRONOX LAB SCIENCES LIMITED,Microcap,198.43,6
-KSHINTL,KSH INTERNATIONAL LIMITED,Microcap,1020.0,6
-LAURUSLABS,Laurus Labs Limited,Midcap,2553.0,6
-LGHL,Laxmi Goldorna House Ltd.,Microcap,287.85,6
-LMW,LMW Limited,Smallcap,17830.0,6
-LOTUSDEV,Sri Lotus Developers and Realty Limited,Microcap,234.55,6
-LTTS,L&T Technology Services Limited,Midcap,4358.8,6
-MACPOWER,Macpower CNC Machines Ltd.,Microcap,2504.8,6
-MAGADSUGAR,Magadh Sugar & Energy Limited,Microcap,599.45,6
-MANAKCOAT,Manaksia Coated Metals & Industries Ltd,Microcap,170.35,6
-MANKIND,Mankind Pharma Limited,Midcap,2735.0,6
-MARICO,Marico Limited,Midcap,939.3,6
-MARINE,Marine Electricals (India) Ltd.,Microcap,450.7,6
-MAZDA,Mazda Ltd.,Microcap,284.8,6
-MBAPL,Madhya Bharat Agro Products Ltd.,Microcap,198.0,6
-MEDANTA,Global Health Limited,Midcap,1469.4,6
-MEESHO,Meesho Limited,Midcap,264.8,6
-MENONBE,Menon Bearings Ltd,Microcap,353.05,6
-METROPOLIS,Metropolis Healthcare Limited,Microcap,625.7,6
-MGEL,MANGALAM GLOBAL ENTERPRISE LIMITED,Microcap,18.56,6
-MMFL,M.M.Forgings Ltd.,Microcap,674.6,6
-MOTILALOFS,Motilal Oswal Financial Services Limited,Midcap,1248.0,6
-MTARTECH,MTAR Technologies Limited,Microcap,7026.0,6
-NAHARINDUS,Nahar Industrial Enterprises Ltd,Microcap,128.95,6
-NAHARSPING,Nahar Spinning Mills Ltd.,Microcap,296.4,6
-NAVINFLUOR,Navin Fluorine International Limited,Smallcap,10785.0,6
-NELCAST,Nelcast Limited,Microcap,160.2,6
-NEOGEN,Neogen Chemicals Limited,Microcap,2996.9,6
-NEPHROPLUS,Nephrocare Health Services Limited,Microcap,683.15,6
-NESCO,Nesco Ltd,Microcap,1111.4,6
-NETWEB,NETWEB TECHNOLOGIES INDIA LIMITED,Smallcap,4478.4,6
-NEULANDLAB,Neuland Laboratories Limited.,Smallcap,21720.0,6
-NH,Narayana Hrudayalaya Limited,Midcap,2051.5,6
-NHPC,NHPC Limited,Midcap,78.75,6
-NILKAMAL,Nilkamal Limited,Microcap,2029.4,6
-NINSYS,NINtec Systems Limited,Microcap,1143.9,6
-NITINSPIN,Nitin Spinners Ltd.,Microcap,741.35,6
-NPST,Network People Services Technologies Limited,Microcap,1800.1,6
-NRBBEARING,NRB Bearings Ltd.,Microcap,485.0,6
-NUVAMA,Nuvama Wealth Management Limited,Smallcap,1854.0,6
-NYKAA,FSN E-Commerce Ventures Limited,Midcap,365.0,6
-ONEPOINT,One Point One Solutions Ltd.,Microcap,79.15,6
-ONWARDTEC,Onward Technologies Ltd.,Microcap,356.45,6
-ORBTEXP,Orbit Exports Ltd.,Microcap,256.92,6
-ORCHPHARMA,Orchid Pharma Limited,Microcap,1068.2,6
-ORICONENT,Oricon Enterprises Ltd.,Microcap,56.8,6
-PARAGMILK,Parag Milk Foods Limited,Microcap,338.45,6
-PARAS,Paras Defence and Space Technologies Limited,Microcap,1431.9,6
-PATELRMART,PATEL RETAIL LIMITED,Microcap,236.7,6
-PDSL,PDS LIMITED,Microcap,465.5,6
-PETRONET,PETRONET LNG LTD.,Midcap,333.75,6
-PGHL,PROCTER & GAMBLE HEALTH LIMITED,Microcap,5751.0,6
-PGIL,Pearl Global Industries Limited,Microcap,1544.6,6
-POWERINDIA,HITACHI ENERGY INDIA LIMITED,Midcap,32700.0,6
-POWERMECH,Power Mech Projects Limited,Microcap,2519.6,6
-PPLPHARMA,PIRAMAL PHARMA LIMITED,Smallcap,252.55,6
-PRIMESECU,Prime Securities Ltd.,Microcap,319.4,6
-PRIVISCL,PRIVI SPECIALITY CHEMICALS LIMITED,Microcap,3705.5,6
-PROZONER,PROZONE REALTY LIMITED,Microcap,60.77,6
-PTCIL,PTC Industries Ltd.,Smallcap,27405.0,6
-PVRINOX,PVR INOX LIMITED,Microcap,1665.6,6
-PWL,Physicswallah Limited,Midcap,138.33,6
-QPOWER,QUALITY POWER ELECTRICAL EQUIPMENTS LIMITED,Microcap,1741.3,6
-QUESS,Quess Corp Limited,Microcap,337.55,6
-RACLGEAR,RACL Geartech Limited,Microcap,1754.5,6
-RAINBOW,Rainbow Children's Medicare Limited,Smallcap,1341.9,6
-RAMCOSYS,Ramco Systems Ltd,Microcap,613.9,6
-RATNAVEER,Ratnaveer Precision Engineering Limited,Microcap,453.4,6
-RAYMOND,Raymond Limited,Microcap,1313.9,6
-RGL,RENAISSANCE GLOBAL LIMITED,Microcap,149.39,6
-RKFORGE,ramkrishna forgings Ltd.,Microcap,817.75,6
-ROSSTECH,Rossell Techsys Limited,Microcap,1556.9,6
-ROTO,Roto Pumps Ltd.,Microcap,70.35,6
-RPEL,RAGHAV PRODUCTIVITY ENHANCERS LIMITED,Microcap,1996.2,6
-RPGLIFE,RPG Life Sciences Limited,Microcap,2711.1,6
-RSWM,RSWM Limited,Microcap,217.53,6
-RUBICON,RUBICON RESEARCH LIMITED,Microcap,1925.3,6
-SAILIFE,Sai Life Sciences Limited,Smallcap,1855.6,6
-SAKAR,Sakar Healthcare Ltd.,Microcap,1001.65,6
-SAMBHV,SAMBHV STEEL TUBES LIMITED,Microcap,175.29,6
-SANGAMIND,Sangam (India) Ltd,Microcap,727.4,6
-SANGHVIMOV,Sanghvi Movers Ltd.,Microcap,407.5,6
-SANSERA,Sansera Engineering Limited,Microcap,5078.3,6
-SAREGAMA,Saregama India Ltd.,Microcap,628.25,6
-SBC,SBC EXPORTS LIMITED,Microcap,71.39,6
-SBCL,Shivalik Bimetal Controls Ltd.,Microcap,1122.8,6
-SHAILY,Shaily Engineering Plastics Ltd.,Microcap,3457.3,6
-SHALPAINTS,Shalimar Paints Ltd.,Microcap,117.68,6
-SHARDAMOTR,Sharda Motor Industries Ltd,Microcap,1103.5,6
-SHREEJISPG,Shreeji Shipping Global Limited,Microcap,926.5,6
-SHRINGARMS,SHRINGAR HOUSE OF MANGALSUTRA LIMITED,Microcap,275.45,6
-SHYAMMETL,Shyam Metalics and Energy Limited,Smallcap,1364.3,6
-SKFINDUS,SKF INDIA (INDUSTRIAL) LIMITED,Smallcap,2753.1,6
-SKIPPER,Skipper Limited,Microcap,530.25,6
-SKMEGGPROD,SKM Egg Products Exports (India) Lt,Microcap,244.67,6
-SKYGOLD,Sky Gold And Diamonds Limited,Microcap,930.25,6
-SMSPHARMA,SMS Pharmaceuticals Ltd,Microcap,503.05,6
-SONACOMS,Sona BLW Precision Forgings Limited,Smallcap,969.0,6
-SPAL,S.P. Apparels Limited,Microcap,997.65,6
-SPORTKING,Sportking India Ltd.,Microcap,268.35,6
-STEL,STEL Holdings Limited,Microcap,671.65,6
-STLNETWORK,STL Networks Limited,Microcap,44.42,6
-STYLAMIND,Stylam Industries Limited,Microcap,3282.9,6
-STYLEBAAZA,Baazar Style Retail Limited,Microcap,551.4,6
-SUBEXLTD,Subex  Ltd,Microcap,20.52,6
-SUDEEPPHRM,Sudeep Pharma Limited,Microcap,1441.3,6
-SUKHJITS,Sukhjit Starch & Chemicals Ltd.,Microcap,188.65,6
-SUNFLAG,Sunflag Iron & Steel Co. Ltd.,Microcap,394.25,6
-SUVEN,Suven Life Sciences Ltd.,Microcap,303.65,6
-SYNCOMF,Syncom Formulations (India) Ltd.,Microcap,26.77,6
-SYRMA,Syrma SGS Technology Limited,Smallcap,1600.7,6
-TALBROAUTO,Talbros Automotive Components Ltd.,Microcap,421.9,6
-TATACOMM,Tata Communications Limited,Midcap,1745.2,6
-TATVA,Tatva Chintan Pharma Chem Limited,Microcap,1691.6,6
-TDPOWERSYS,TD Power Systems Ltd,Microcap,676.7,6
-TEXINFRA,Texmaco Infrastructure & Holdings Ltd,Microcap,125.46,6
-TFCILTD,Tourism Finance Corpn. Of India Ltd,Microcap,174.56,6
-THOMASCOOK,Thomas Cook (India) Ltd.,Microcap,132.52,6
-THYROCARE,Thyrocare Technologies Limited,Microcap,525.55,6
-TI,Tilaknagar Industries Ltd,Microcap,546.15,6
-TIMETECHNO,Time Technoplast Limited,Microcap,211.04,6
-TIPSMUSIC,TIPS MUSIC LIMITED,Microcap,802.25,6
-TPLPLASTEH,TPL Plastech Limited,Microcap,87.6,6
-TSFINV,TSF Investments Ltd.,Microcap,450.15,6
-UNIMECH,Unimech Aerospace and Manufacturing Limited,Microcap,1912.8,6
-UNITEDPOLY,United Polyfab Gujarat Ltd.,Microcap,53.8,6
-UNOMINDA,UNO Minda Limited,Midcap,1430.0,6
-URBANCO,Urban Company Limited,Smallcap,195.89,6
-UTTAMSUGAR,Uttam Sugar Mills Ltd,Microcap,390.05,6
-VARROC,Varroc Engineering Limited,Microcap,819.35,6
-VHL,Vardhman Holdings Limited,Microcap,3614.1,6
-VIJAYA,Vijaya Diagnostic Centre Limited,Microcap,1598.4,6
-VMART,V-Mart Retail Limited,Microcap,812.45,6
-VRLLOG,VRL Logistics Limited,Microcap,332.25,6
-VSSL,Vardhman Special Steels Ltd,Microcap,381.35,6
-WELCORP,Welspun Corp Limited,Smallcap,2385.9,6
-WELSPUNLIV,WELSPUN LIVING LIMITED,Smallcap,291.05,6
-WHEELS,WHEELS INDIA LTD,Microcap,2246.8,6
-WINDLAS,Windlas Biotech Limited,Microcap,966.0,6
-WOCKPHARMA,Wockhardt Ltd,Smallcap,2381.3,6
-YASHO,YASHO INDUSTRIES LIMITED,Microcap,3655.0,6
-YATHARTH,YATHARTH HOSPITAL & TRAUMA CARE SERVICES LIMITED,Microcap,1146.0,6
-ZENTEC,Zen Technologies Ltd.,Smallcap,1982.8,6
-ZOTA,Zota Health Care Ltd.,Microcap,1330.5,6
-ZYDUSLIFE,Zydus Lifesciences Limited,Midcap,1205.8,6
-ADVANCE,Advance Agrolife Limited,Microcap,122.87,5
-AJMERA,Ajmera Realty & Infra India Limited,Microcap,154.11,5
-ASAHIINDIA,Asahi India Glass Ltd.,Smallcap,1170.4,5
-AURUM,Aurum PropTech Limited,Microcap,218.85,5
-BANCOINDIA,Banco Products (India) Ltd.,Microcap,692.95,5
-BANKINDIA,Bank of India,Midcap,160.98,5
-BELRISE,BELRISE INDUSTRIES LIMITED,Smallcap,241.33,5
-BHAGERIA,Bhageria Industries Limited,Microcap,348.4,5
-BIOCON,Biocon Ltd.,Midcap,378.8,5
-CONSOFINVT,Consolidated Finvest & Holdings Ltd.,Microcap,320.0,5
-COROMANDEL,Coromandel International Limited,Midcap,1959.0,5
-DSSL,Dynacons Systems & Solutions Ltd.,Microcap,1087.5,5
-FAZE3Q,Faze Three Ltd.,Microcap,566.95,5
-FCL,Fineotex Chemical Limited,Microcap,47.62,5
-FILATEX,Filatex India Ltd.,Microcap,112.71,5
-GMRAIRPORT,GMR Airports Limited,Midcap,100.75,5
-HESTERBIO,Hester Biosciences Ltd,Microcap,2309.9,5
-HINDOILEXP,Hindustan Oil Exploration Co. Ltd.,Microcap,220.31,5
-HMVL,Hindustan Media Ventures Limited,Microcap,98.46,5
-INDORAMA,Indo Rama Synthetics (India) Ltd.,Microcap,79.46,5
-IRISDOREME,Iris Clothings Ltd.,Microcap,57.04,5
-KRISHANA,Krishana Phoschem Ltd.,Microcap,244.77,5
-LEMONTREE,Lemon Tree Hotels Limited,Smallcap,125.41,5
-LUPIN,Lupin Ltd,Midcap,2115.8,5
-MAHABANK,Bank of maharashtra,Midcap,97.67,5
-MAHSCOOTER,Maharashtra Scooters Ltd.,Smallcap,12718.0,5
-MAXESTATES,Max Estates Limited,Microcap,604.15,5
-MMP,MMP Industries Ltd.,Microcap,459.1,5
-OAL,ORIENTAL AROMATICS LIMITED,Microcap,502.2,5
-OBEROIRLTY,OBEROI REALTY LIMITED,Midcap,1908.0,5
-ORIENTHOT,Oriental Hotels Ltd.,Microcap,179.73,5
-PANAMAPET,Panama Petrochem Ltd.,Microcap,449.2,5
-PARACABLES,Paramount Communications Ltd.,Microcap,61.35,5
-PRESTIGE,Prestige Estates Projects Limited,Midcap,1775.0,5
-RAMCOIND,Ramco Industries Ltd,Microcap,316.85,5
-RBA,Restaurant Brands Asia Limited,Microcap,89.8,5
-SASKEN,Sasken Technologies Limited,Microcap,1907.4,5
-STARHEALTH,Star Health and Allied Insurance Company Limited,Smallcap,572.05,5
-TNPETRO,Tamilnadu Petroproducts Ltd,Microcap,114.56,5
-WELENT,Welspun Enterprises Limited,Microcap,703.4,5
-YUKEN,Yuken India Ltd.,Microcap,1066.2,5
-360ONE,360 ONE WAM LIMITED,Midcap,1205.0,4
-ABCAPITAL,Aditya Birla Capital Ltd,Midcap,411.5,4
-AFFLE,AFFLE 3I LIMITED,Smallcap,1617.6,4
-AJAXENGG,AJAX Engineering Limited,Microcap,591.8,4
-ALEMBICLTD,Alembic  Ltd,Microcap,106.02,4
-BALAJITELE,Balaji Telefilms Ltd.,Microcap,97.67,4
-BALUFORGE,BALU FORGE INDUSTRIES LIMITED,Microcap,522.2,4
-CDSL,Central Depository Services (India) Ltd.,Smallcap,1430.3,4
-CNL,CREATIVE NEWTECH LIMITED,Microcap,1316.4,4
-COFORGE,COFORGE LIMITED,Midcap,2065.0,4
-CORONA,Corona Remedies Limited,Microcap,2251.4,4
-GPPL,Gujarat Pipavav Port Limited,Microcap,172.36,4
-IDFCFIRSTB,IDFC FIRST BANK LIMITED,Midcap,85.43,4
-J&KBANK,Jammu and Kashmir Bank Ltd.,Microcap,145.63,4
-JKCEMENT,J.K. CEMENT LTD,Midcap,5364.5,4
-KFINTECH,KFin Technologies Limited,Smallcap,955.95,4
-KIRIINDUS,KIRI INDUSTRIES LIMITED,Microcap,489.6,4
-KROSS,Kross Limited,Microcap,275.65,4
-LALPATHLAB,Dr. Lal Pathlabs Limited,Smallcap,1992.9,4
-LICHSGFIN,Lic Housing Finance Ltd.,Smallcap,594.25,4
-LUMAXTECH,Lumax Auto Technologies Ltd.,Microcap,2344.4,4
-MINDACORP,Minda Corporation Limited,Smallcap,712.2,4
-MODIS,MODI’S NAVNIRMAN LIMITED,Microcap,442.7,4
-MSTCLTD,MSTC Limited,Microcap,660.5,4
-MSUMI,Motherson Sumi Wiring India Limited,Smallcap,41.14,4
-MWL,Mangalam Worldwide Ltd.,Microcap,41.97,4
-NRAIL,N.R.Agarwal Industries Ltd.,Microcap,627.5,4
-NUVOCO,Nuvoco Vistas Corporation Limited,Smallcap,352.5,4
-PERSISTENT,Persistent Systems Limited,Midcap,6148.0,4
-PGEL,PG Electroplast Limited,Smallcap,569.0,4
-PHOENIXLTD,The Phoenix Mills Ltd.,Midcap,2240.0,4
-POONAWALLA,POONAWALLA FINCORP LIMITED,Midcap,499.15,4
-PRECOT,Precot Ltd.,Microcap,690.7,4
-RBLBANK,RBL Bank Limited,Smallcap,390.0,4
-SHILPAMED,Shilpa Medicare Ltd.,Microcap,888.65,4
-SHRIPISTON,SHRIRAM PISTONS & RINGS LTD,Microcap,4278.3,4
-SIMPLEXINF,Simplex Infrastructures Limited,Microcap,292.3,4
-SOLARA,SOLARA ACTIVE PHARMA SCIENCES LIMITED,Microcap,638.25,4
-SPECTRUM,Spectrum Electrical Industries Limited,Microcap,4001.1,4
-SUNTV,SUN TV NETWORK LIMITED,Smallcap,646.55,4
-THELEELA,Leela Palaces Hotels & Resorts Limited,Smallcap,690.0,4
-TVSSRICHAK,TVS Srichakra Ltd.,Microcap,4495.6,4
-UNITDSPR,United Spirits Limited,Midcap,1450.0,4
-VADILALIND,Vadilal Industries Ltd.,Microcap,7241.0,4
-WEWORK,WeWork India Management Limited,Microcap,694.7,4
-XPROINDIA,Xpro India Ltd.,Microcap,1184.7,4
-63MOONS,63 Moons Technologies Limited,Microcap,880.35,3
-AGARWALEYE,Dr. Agarwal's Health Care Limited,Smallcap,547.55,3
-ALIVUS,ALIVUS LIFE SCIENCES LIMITED,Microcap,1415.0,3
-ARIHANTCAP,Arihant Capital Markets Ltd.,Microcap,86.55,3
-BLISSGVS,Bliss GVS Pharma Limited,Microcap,646.3,3
-BLUSPRING,Bluspring Enterprises Limited,Microcap,145.53,3
-BODALCHEM,Bodal Chemicals Ltd,Microcap,141.84,3
-COMSYN,Commercial Syn Bags Limited,Microcap,258.9,3
-EMCURE,Emcure Pharmaceuticals Limited,Smallcap,2223.7,3
-ENTERO,Entero Healthcare Solutions Limited,Microcap,1800.1,3
-ESAFSFB,ESAF Small Finance Bank Ltd,Microcap,42.15,3
-FEDERALBNK,Federal Bank Ltd.,Midcap,349.0,3
-FIEMIND,FIEM INDUSTRIES LIMITED,Microcap,2042.0,3
-GALAPREC,Gala Precision Engineering Limited,Microcap,1129.8,3
-GRWRHITECH,GARWARE HI-TECH FILMS LIMITED,Microcap,7530.0,3
-GUFICBIO,Gufic BioSciences Ltd.,Microcap,426.95,3
-IGPL,IG Petrochemicals Ltd,Microcap,527.1,3
-INDIANB,Indian Bank,Midcap,905.6,3
-INDSWFTLAB,Ind-Swift Laboratories Ltd.,Microcap,322.25,3
-ISGEC,ISGEC Heavy Engineering Limited,Microcap,986.2,3
-JINDALPHOT,Jindal Photo Limited,Microcap,1106.0,3
-JINDALSTEL,JINDAL STEEL LIMITED,Midcap,1124.0,3
-KAMDHENU,Kamdhenu Limited,Microcap,37.23,3
-KILITCH,Kilitch Drugs (I) Ltd.,Microcap,212.93,3
-KRBL,KRBL Ltd.,Microcap,409.05,3
-LENSKART,Lenskart Solutions Limited,Midcap,712.4,3
-LINDEINDIA,Linde India Limited,Midcap,6592.5,3
-NAZARA,Nazara Technologies Limited,Microcap,391.0,3
-PAYTM,One 97 Communications Limited,Midcap,1762.0,3
-RADICO,Radico Khaitan Ltd.,Midcap,4585.0,3
-SANATHAN,Sanathan Textiles Limited,Microcap,557.3,3
+IIFLCAPS,IIFL CAPITAL SERVICES LIMITED,Microcap,347.05,6
+IMPAL,INDIA MOTOR PARTS & ACCESSORIES LTD,Microcap,1078.0,6
+INDGN,Indegene Limited,Smallcap,681.85,6
+INDIGOPNTS,Indigo Paints Limited,Microcap,1123.6,6
+INDNIPPON,India Nippon Electricals Ltd,Microcap,1223.2,6
+INOXINDIA,INOX India Limited,Microcap,2310.2,6
+ITCHOTELS,ITC Hotels Limited,Midcap,198.64,6
+JASH,Jash Engineering Ltd.,Microcap,538.4,6
+JAYAGROGN,Jayant Agro-Organics Limited.,Microcap,237.83,6
+JAYBARMARU,Jay Bharat Maruti Ltd.,Microcap,132.67,6
+JAYNECOIND,Jayaswal Neco Industries Ltd,Microcap,94.51,6
+JSWINFRA,JSW Infrastructure Limited,Midcap,353.1,6
+JYOTICNC,Jyoti CNC Automation Limited,Smallcap,1119.3,6
+KABRAEXTRU,Kabra Extrusion Technik Ltd,Microcap,813.55,6
+KAMDHENU,Kamdhenu Limited,Microcap,38.03,6
+KAPSTON,Kapston Services Ltd.,Microcap,632.85,6
+KAYA,Kaya Limited,Microcap,331.0,6
+KFINTECH,KFin Technologies Limited,Smallcap,982.0,6
+KITEX,Kitex Garmenets Ltd.,Microcap,185.11,6
+KMEW,Knowledge Marine & Engineering Works Limited,Microcap,725.3,6
+KOLTEPATIL,Kolte-Patil Developers Ltd,Microcap,457.8,6
+KOPRAN,Kopran Ltd.,Microcap,301.35,6
+KPRMILL,K.P.R. Mill Ltd.,Midcap,1211.0,6
+KRBL,KRBL Ltd.,Microcap,414.45,6
+KRISHNADEF,Krishna Defence and Allied Industries Ltd.,Microcap,1525.4,6
+KRONOX,KRONOX LAB SCIENCES LIMITED,Microcap,196.17,6
+KROSS,Kross Limited,Microcap,283.6,6
+KSHINTL,KSH INTERNATIONAL LIMITED,Microcap,1107.9,6
+LAURUSLABS,Laurus Labs Limited,Midcap,2592.0,6
+LGHL,Laxmi Goldorna House Ltd.,Microcap,288.0,6
+LICHSGFIN,Lic Housing Finance Ltd.,Smallcap,604.0,6
+LMW,LMW Limited,Smallcap,18105.0,6
+LOTUSDEV,Sri Lotus Developers and Realty Limited,Microcap,234.98,6
+MACPOWER,Macpower CNC Machines Ltd.,Microcap,2501.4,6
+MAGADSUGAR,Magadh Sugar & Energy Limited,Microcap,627.15,6
+MAHABANK,Bank of maharashtra,Midcap,99.99,6
+MANKIND,Mankind Pharma Limited,Midcap,2750.0,6
+MARINE,Marine Electricals (India) Ltd.,Microcap,441.5,6
+MEDANTA,Global Health Limited,Midcap,1464.1,6
+MEESHO,Meesho Limited,Midcap,268.7,6
+MENONBE,Menon Bearings Ltd,Microcap,338.4,6
+METROPOLIS,Metropolis Healthcare Limited,Microcap,620.3,6
+MGEL,MANGALAM GLOBAL ENTERPRISE LIMITED,Microcap,19.15,6
+MMFL,M.M.Forgings Ltd.,Microcap,673.85,6
+MOTILALOFS,Motilal Oswal Financial Services Limited,Midcap,1240.7,6
+MTARTECH,MTAR Technologies Limited,Microcap,7019.0,6
+NAHARSPING,Nahar Spinning Mills Ltd.,Microcap,290.7,6
+NAVINFLUOR,Navin Fluorine International Limited,Smallcap,10699.0,6
+NELCAST,Nelcast Limited,Microcap,160.73,6
+NEPHROPLUS,Nephrocare Health Services Limited,Microcap,680.15,6
+NESCO,Nesco Ltd,Microcap,1106.2,6
+NEULANDLAB,Neuland Laboratories Limited.,Smallcap,21850.0,6
+NH,Narayana Hrudayalaya Limited,Midcap,2033.1,6
+NHPC,NHPC Limited,Midcap,78.35,6
+NINSYS,NINtec Systems Limited,Microcap,1199.4,6
+NITINSPIN,Nitin Spinners Ltd.,Microcap,736.2,6
+NRBBEARING,NRB Bearings Ltd.,Microcap,478.2,6
+NUVOCO,Nuvoco Vistas Corporation Limited,Smallcap,361.1,6
+OBEROIRLTY,OBEROI REALTY LIMITED,Midcap,1934.0,6
+ONEPOINT,One Point One Solutions Ltd.,Microcap,79.32,6
+ONWARDTEC,Onward Technologies Ltd.,Microcap,368.3,6
+ORBTEXP,Orbit Exports Ltd.,Microcap,263.26,6
+ORCHPHARMA,Orchid Pharma Limited,Microcap,1085.4,6
+PARAGMILK,Parag Milk Foods Limited,Microcap,357.3,6
+PARAS,Paras Defence and Space Technologies Limited,Microcap,1533.5,6
+PATELRMART,PATEL RETAIL LIMITED,Microcap,240.02,6
+PCJEWELLER,PC JEWELLER LIMITED,Microcap,15.16,6
+PDSL,PDS LIMITED,Microcap,465.35,6
+PETRONET,PETRONET LNG LTD.,Midcap,345.0,6
+PGHL,PROCTER & GAMBLE HEALTH LIMITED,Microcap,5791.5,6
+PNBHOUSING,PNB Housing Finance Limited,Smallcap,1162.8,6
+POWERINDIA,HITACHI ENERGY INDIA LIMITED,Midcap,32260.0,6
+POWERMECH,Power Mech Projects Limited,Microcap,2527.2,6
+PPLPHARMA,PIRAMAL PHARMA LIMITED,Smallcap,249.01,6
+PRESTIGE,Prestige Estates Projects Limited,Midcap,1810.0,6
+PRIMESECU,Prime Securities Ltd.,Microcap,317.8,6
+PRIVISCL,PRIVI SPECIALITY CHEMICALS LIMITED,Microcap,3736.6,6
+PROSTARM,PROSTARM INFO SYSTEMS LIMITED,Microcap,140.92,6
+PROZONER,PROZONE REALTY LIMITED,Microcap,62.19,6
+PTCIL,PTC Industries Ltd.,Smallcap,27625.0,6
+PVRINOX,PVR INOX LIMITED,Microcap,1681.0,6
+PWL,Physicswallah Limited,Midcap,139.08,6
+QPOWER,QUALITY POWER ELECTRICAL EQUIPMENTS LIMITED,Microcap,1712.4,6
+QUESS,Quess Corp Limited,Microcap,337.95,6
+RACLGEAR,RACL Geartech Limited,Microcap,1773.2,6
+RAMCOIND,Ramco Industries Ltd,Microcap,322.9,6
+RAMCOSYS,Ramco Systems Ltd,Microcap,602.9,6
+RANEHOLDIN,Rane Holdings Ltd.,Microcap,1568.4,6
+RATNAVEER,Ratnaveer Precision Engineering Limited,Microcap,480.05,6
+RAYMOND,Raymond Limited,Microcap,1298.5,6
+RBA,Restaurant Brands Asia Limited,Microcap,90.36,6
+RBLBANK,RBL Bank Limited,Smallcap,408.9,6
+RKFORGE,ramkrishna forgings Ltd.,Microcap,802.45,6
+RPEL,RAGHAV PRODUCTIVITY ENHANCERS LIMITED,Microcap,2058.8,6
+RPGLIFE,RPG Life Sciences Limited,Microcap,2689.2,6
+RSWM,RSWM Limited,Microcap,216.78,6
+RUBICON,RUBICON RESEARCH LIMITED,Microcap,1980.2,6
+RUSHIL,Rushil Decor Limited,Microcap,22.0,6
+SAGILITY,Sagility Limited,Smallcap,45.1,6
+SAILIFE,Sai Life Sciences Limited,Smallcap,1864.8,6
+SAKAR,Sakar Healthcare Ltd.,Microcap,1028.85,6
+SAMBHV,SAMBHV STEEL TUBES LIMITED,Microcap,178.64,6
+SANGAMIND,Sangam (India) Ltd,Microcap,725.5,6
+SANSERA,Sansera Engineering Limited,Microcap,5100.1,6
+SBC,SBC EXPORTS LIMITED,Microcap,71.06,6
+SBCL,Shivalik Bimetal Controls Ltd.,Microcap,1181.2,6
+SHAILY,Shaily Engineering Plastics Ltd.,Microcap,3442.3,6
+SHALPAINTS,Shalimar Paints Ltd.,Microcap,119.15,6
+SHARDAMOTR,Sharda Motor Industries Ltd,Microcap,1111.6,6
+SHILPAMED,Shilpa Medicare Ltd.,Microcap,913.45,6
+SHREEJISPG,Shreeji Shipping Global Limited,Microcap,929.7,6
+SHRINGARMS,SHRINGAR HOUSE OF MANGALSUTRA LIMITED,Microcap,286.85,6
+SIMPLEXINF,Simplex Infrastructures Limited,Microcap,301.25,6
+SKFINDUS,SKF INDIA (INDUSTRIAL) LIMITED,Smallcap,2746.6,6
+SKIPPER,Skipper Limited,Microcap,521.9,6
+SKMEGGPROD,SKM Egg Products Exports (India) Lt,Microcap,242.81,6
+SMSPHARMA,SMS Pharmaceuticals Ltd,Microcap,508.1,6
+SONACOMS,Sona BLW Precision Forgings Limited,Smallcap,958.5,6
+STARHEALTH,Star Health and Allied Insurance Company Limited,Smallcap,589.0,6
+STEL,STEL Holdings Limited,Microcap,677.3,6
+STLNETWORK,STL Networks Limited,Microcap,46.06,6
+STYLAMIND,Stylam Industries Limited,Microcap,3261.8,6
+STYLEBAAZA,Baazar Style Retail Limited,Microcap,555.35,6
+SUBEXLTD,Subex  Ltd,Microcap,20.3,6
+SUDEEPPHRM,Sudeep Pharma Limited,Microcap,1479.0,6
+SUKHJITS,Sukhjit Starch & Chemicals Ltd.,Microcap,188.55,6
+SUNFLAG,Sunflag Iron & Steel Co. Ltd.,Microcap,397.7,6
+SUVEN,Suven Life Sciences Ltd.,Microcap,295.4,6
+SYNCOMF,Syncom Formulations (India) Ltd.,Microcap,29.95,6
+SYRMA,Syrma SGS Technology Limited,Smallcap,1608.3,6
+TALBROAUTO,Talbros Automotive Components Ltd.,Microcap,417.65,6
+TASTYBITE,Tasty Bite Eatables Ltd.,Microcap,10275.0,6
+TATACOMM,Tata Communications Limited,Midcap,1760.9,6
+TATVA,Tatva Chintan Pharma Chem Limited,Microcap,1740.2,6
+TCPLPACK,TCPL Packaging Limited,Microcap,4537.3,6
+TDPOWERSYS,TD Power Systems Ltd,Microcap,684.2,6
+TEXINFRA,Texmaco Infrastructure & Holdings Ltd,Microcap,124.95,6
+TFCILTD,Tourism Finance Corpn. Of India Ltd,Microcap,174.6,6
+THOMASCOOK,Thomas Cook (India) Ltd.,Microcap,132.81,6
+THYROCARE,Thyrocare Technologies Limited,Microcap,525.1,6
+TI,Tilaknagar Industries Ltd,Microcap,548.9,6
+TINNARUBR,Tinna Rubber and Infrastructure Limited,Microcap,913.1,6
+TIPSMUSIC,TIPS MUSIC LIMITED,Microcap,812.85,6
+TPLPLASTEH,TPL Plastech Limited,Microcap,81.81,6
+TSFINV,TSF Investments Ltd.,Microcap,451.0,6
+UNIMECH,Unimech Aerospace and Manufacturing Limited,Microcap,1902.7,6
+UNITDSPR,United Spirits Limited,Midcap,1468.0,6
+UNOMINDA,UNO Minda Limited,Midcap,1409.0,6
+URBANCO,Urban Company Limited,Smallcap,197.42,6
+UTTAMSUGAR,Uttam Sugar Mills Ltd,Microcap,405.1,6
+VARROC,Varroc Engineering Limited,Microcap,827.9,6
+VIJAYA,Vijaya Diagnostic Centre Limited,Microcap,1632.5,6
+VMART,V-Mart Retail Limited,Microcap,810.45,6
+VRLLOG,VRL Logistics Limited,Microcap,335.65,6
+VSSL,Vardhman Special Steels Ltd,Microcap,384.65,6
+WINDLAS,Windlas Biotech Limited,Microcap,971.1,6
+WOCKPHARMA,Wockhardt Ltd,Smallcap,2403.3,6
+YASHO,YASHO INDUSTRIES LIMITED,Microcap,3650.7,6
+YATHARTH,YATHARTH HOSPITAL & TRAUMA CARE SERVICES LIMITED,Microcap,1145.4,6
+ZENTEC,Zen Technologies Ltd.,Smallcap,1934.4,6
+ZOTA,Zota Health Care Ltd.,Microcap,1359.3,6
+63MOONS,63 Moons Technologies Limited,Microcap,893.0,5
+AARTIDRUGS,Aarti Drugs Limited,Microcap,494.6,5
+ALICON,Alicon Castalloy Limited,Microcap,1004.15,5
+ATHERENERG,Ather Energy Limited,Smallcap,1947.0,5
+AVALON,Avalon Technologies Limited,Microcap,1974.8,5
+AXISCADES,AXISCADES TECHNOLOGIES LIMITED,Microcap,1899.9,5
+BBOX,BLACK BOX LIMITED,Microcap,909.95,5
+BHEL,Bharat Heavy Electricals Ltd.,Midcap,437.5,5
+BIOCON,Biocon Ltd.,Midcap,377.0,5
+CDSL,Central Depository Services (India) Ltd.,Smallcap,1434.0,5
+CYIENTDLM,Cyient DLM Limited,Microcap,834.55,5
+DELHIVERY,Delhivery Limited,Smallcap,459.75,5
+EIHOTEL,EIH Ltd,Smallcap,351.25,5
+FILATEX,Filatex India Ltd.,Microcap,112.2,5
+FORTIS,Fortis Healthcare Ltd,Midcap,860.5,5
+FOSECOIND,Foseco India Ltd,Microcap,6074.5,5
+GHCLTEXTIL,GHCL Textiles Limited,Microcap,148.79,5
+GLAND,Gland Pharma Limited,Smallcap,3438.4,5
+GNA,G N A Axles Limited,Microcap,546.1,5
+GOKEX,Gokaldas Exports Ltd,Microcap,778.0,5
+HINDOILEXP,Hindustan Oil Exploration Co. Ltd.,Microcap,218.71,5
+IDFCFIRSTB,IDFC FIRST BANK LIMITED,Midcap,86.5,5
+JINDALPHOT,Jindal Photo Limited,Microcap,1109.6,5
+JLHL,Jupiter Life Line Hospitals Limited,Microcap,324.25,5
+KALYANKJIL,Kalyan Jewellers India Limited,Midcap,677.5,5
+LTTS,L&T Technology Services Limited,Midcap,4336.3,5
+MAHSCOOTER,Maharashtra Scooters Ltd.,Smallcap,12715.0,5
+MARICO,Marico Limited,Midcap,929.75,5
+MATRIMONY,Matrimony.com Limited,Microcap,528.45,5
+MAXESTATES,Max Estates Limited,Microcap,605.3,5
+NAHARINDUS,Nahar Industrial Enterprises Ltd,Microcap,126.91,5
+NEOGEN,Neogen Chemicals Limited,Microcap,2910.9,5
+ORIENTHOT,Oriental Hotels Ltd.,Microcap,179.69,5
+PGIL,Pearl Global Industries Limited,Microcap,1509.4,5
+PHOENIXLTD,The Phoenix Mills Ltd.,Midcap,2253.0,5
+PRECOT,Precot Ltd.,Microcap,704.65,5
+RAINBOW,Rainbow Children's Medicare Limited,Smallcap,1338.0,5
+ROSSTECH,Rossell Techsys Limited,Microcap,1535.2,5
+SANGHVIMOV,Sanghvi Movers Ltd.,Microcap,394.25,5
+SASKEN,Sasken Technologies Limited,Microcap,1912.8,5
+SHYAMMETL,Shyam Metalics and Energy Limited,Smallcap,1344.4,5
+SOFTTECH,SoftTech Engineers Limited,Microcap,431.1,5
+SPAL,S.P. Apparels Limited,Microcap,964.7,5
+SPORTKING,Sportking India Ltd.,Microcap,259.1,5
+TATAINVEST,Tata Investment Corporation Ltd.,Midcap,640.7,5
+THEJO,Thejo Engineering Ltd.,Microcap,2009.3,5
+TIMETECHNO,Time Technoplast Limited,Microcap,205.73,5
+TNPETRO,Tamilnadu Petroproducts Ltd,Microcap,115.04,5
+UNIPARTS,Uniparts India Limited,Microcap,741.05,5
+VADILALIND,Vadilal Industries Ltd.,Microcap,7312.5,5
+WELSPUNLIV,WELSPUN LIVING LIMITED,Smallcap,283.9,5
+AFFLE,AFFLE 3I LIMITED,Smallcap,1615.1,4
+AGARWALEYE,Dr. Agarwal's Health Care Limited,Smallcap,551.5,4
+AJAXENGG,AJAX Engineering Limited,Microcap,589.8,4
+AJMERA,Ajmera Realty & Infra India Limited,Microcap,151.45,4
+ASAHIINDIA,Asahi India Glass Ltd.,Smallcap,1164.8,4
+BALAJITELE,Balaji Telefilms Ltd.,Microcap,98.75,4
+BALUFORGE,BALU FORGE INDUSTRIES LIMITED,Microcap,519.1,4
+BHAGERIA,Bhageria Industries Limited,Microcap,343.35,4
+CPPLUS,Aditya Infotech Limited,Smallcap,4194.0,4
+ENGINERSIN,Engineers India Ltd.,Microcap,299.05,4
+FAZE3Q,Faze Three Ltd.,Microcap,550.7,4
+GVT&D,GE Vernova T&D India Limited,Midcap,4268.0,4
+HINDPETRO,Hindustan Petroleum Corporation Ltd,Midcap,379.65,4
+HMVL,Hindustan Media Ventures Limited,Microcap,94.53,4
+ITDC,India Tourism Development Corporati,Microcap,663.1,4
+J&KBANK,Jammu and Kashmir Bank Ltd.,Microcap,148.68,4
+JAYKAY,Jaykay Enterprises Limited,Microcap,190.17,4
+KAJARIACER,Kajaria Ceramics Ltd,Smallcap,1207.2,4
+KDDL,KDDL Ltd,Microcap,4606.9,4
+KIMS,Krishna Institute of Medical Sciences Limited,Smallcap,769.8,4
+KRISHANA,Krishana Phoschem Ltd.,Microcap,244.2,4
+LALPATHLAB,Dr. Lal Pathlabs Limited,Smallcap,1991.0,4
+LENSKART,Lenskart Solutions Limited,Midcap,720.0,4
+LUMAXTECH,Lumax Auto Technologies Ltd.,Microcap,2339.3,4
+MBAPL,Madhya Bharat Agro Products Ltd.,Microcap,194.94,4
+MSUMI,Motherson Sumi Wiring India Limited,Smallcap,40.37,4
+OAL,ORIENTAL AROMATICS LIMITED,Microcap,489.45,4
+PANAMAPET,Panama Petrochem Ltd.,Microcap,446.95,4
+PERSISTENT,Persistent Systems Limited,Midcap,6160.0,4
+PGEL,PG Electroplast Limited,Smallcap,568.4,4
+POONAWALLA,POONAWALLA FINCORP LIMITED,Midcap,496.0,4
+RADICO,Radico Khaitan Ltd.,Midcap,4599.6,4
+REGAAL,REGAAL RESOURCES LIMITED,Microcap,94.99,4
+ROTO,Roto Pumps Ltd.,Microcap,69.27,4
+SPECTRUM,Spectrum Electrical Industries Limited,Microcap,3997.9,4
+SUDARSCHEM,Sudarshan Chemical Indus. Ltd.,Microcap,1108.7,4
+SUNTV,SUN TV NETWORK LIMITED,Smallcap,645.1,4
+TBZ,Tribhovandas Bhimji Zaveri Limited,Microcap,566.35,4
+THELEELA,Leela Palaces Hotels & Resorts Limited,Smallcap,690.6,4
+TVSSRICHAK,TVS Srichakra Ltd.,Microcap,4526.6,4
+VHL,Vardhman Holdings Limited,Microcap,3561.4,4
+WELCORP,Welspun Corp Limited,Smallcap,2335.0,4
+ALEMBICLTD,Alembic  Ltd,Microcap,105.11,3
+ALIVUS,ALIVUS LIFE SCIENCES LIMITED,Microcap,1400.4,3
+ARIHANTCAP,Arihant Capital Markets Ltd.,Microcap,86.07,3
+BODALCHEM,Bodal Chemicals Ltd,Microcap,141.9,3
+CEATLTD,Ceat Ltd.,Smallcap,3464.2,3
+COMSYN,Commercial Syn Bags Limited,Microcap,255.8,3
+COROMANDEL,Coromandel International Limited,Midcap,1952.0,3
+EMCURE,Emcure Pharmaceuticals Limited,Smallcap,2210.6,3
+ENTERO,Entero Healthcare Solutions Limited,Microcap,1768.6,3
+FEDERALBNK,Federal Bank Ltd.,Midcap,355.9,3
+FIEMIND,FIEM INDUSTRIES LIMITED,Microcap,2044.6,3
+GABRIEL,Gabriel India Ltd.,Smallcap,1445.9,3
+GMRAIRPORT,GMR Airports Limited,Midcap,99.56,3
+GRANULES,Granules India Ltd.,Smallcap,823.55,3
+GRWRHITECH,GARWARE HI-TECH FILMS LIMITED,Microcap,7504.5,3
+HESTERBIO,Hester Biosciences Ltd,Microcap,2291.7,3
+INDIANB,Indian Bank,Midcap,913.4,3
+INDSWFTLAB,Ind-Swift Laboratories Ltd.,Microcap,321.7,3
+ISGEC,ISGEC Heavy Engineering Limited,Microcap,970.1,3
+KILITCH,Kilitch Drugs (I) Ltd.,Microcap,213.9,3
+LINDEINDIA,Linde India Limited,Midcap,6588.5,3
+MANAKCOAT,Manaksia Coated Metals & Industries Ltd,Microcap,157.14,3
+MAZDA,Mazda Ltd.,Microcap,281.65,3
+MINDACORP,Minda Corporation Limited,Smallcap,707.3,3
+MMP,MMP Industries Ltd.,Microcap,449.15,3
+MODIS,MODI’S NAVNIRMAN LIMITED,Microcap,436.15,3
+MWL,Mangalam Worldwide Ltd.,Microcap,41.74,3
+NILKAMAL,Nilkamal Limited,Microcap,2003.3,3
+NPST,Network People Services Technologies Limited,Microcap,1751.2,3
+NRAIL,N.R.Agarwal Industries Ltd.,Microcap,618.35,3
+NUVAMA,Nuvama Wealth Management Limited,Smallcap,1822.6,3
+NYKAA,FSN E-Commerce Ventures Limited,Midcap,355.05,3
+PAYTM,One 97 Communications Limited,Midcap,1745.0,3
+ROLEXRINGS,Rolex Rings Limited,Microcap,185.41,3
+SANATHAN,Sanathan Textiles Limited,Microcap,561.8,3
+SAREGAMA,Saregama India Ltd.,Microcap,615.65,3
 SASTASUNDR,Sastasundar Ventures Limited,Microcap,307.45,3
-SEJALLTD,SEJAL GLASS LIMITED,Microcap,866.2,3
-SHREERAMA,Shree Rama Multi-tech Ltd.,Microcap,50.15,3
-STEELCAS,Steelcast Ltd.,Microcap,360.05,3
-TANLA,TANLA PLATFORMS LIMITED,Microcap,646.85,3
-TASTYBITE,Tasty Bite Eatables Ltd.,Microcap,10039.0,3
-TCPLPACK,TCPL Packaging Limited,Microcap,4252.7,3
-ACMESOLAR,ACME Solar Holdings Limited,Smallcap,407.5,2
-AIIL,Authum Investment & Infrastructure Limited,Midcap,546.25,2
-ASKAUTOLTD,ASK Automotive Limited,Microcap,611.4,2
-BIL,Bhartiya International Ltd.,Microcap,1013.9,2
-BLSE,BLS E-Services Limited,Microcap,147.35,2
-CEMPRO,Cemindia Projects Limited,Smallcap,1287.5,2
-CUB,City Union Bank Ltd,Smallcap,225.4,2
-DPABHUSHAN,D P ABHUSHAN LIMITED,Microcap,1815.8,2
-EMAMIPAP,Emami Paper Mills Ltd.,Microcap,110.53,2
-GABRIEL,Gabriel India Ltd.,Smallcap,1430.2,2
-GOODLUCK,Goodluck India Limited,Microcap,510.65,2
-GULFOILLUB,Gulf Oil Lubricants India Limited,Microcap,1102.3,2
-KAMATHOTEL,Kamat Hotels (India) ltd.,Microcap,221.33,2
-KINGFA,Kingfa Science & Technology (India) Ltd,Microcap,6080.0,2
-MAHASTEEL,Mahamaya Steel Industries Limited,Microcap,1323.3,2
-MANORAMA,Manorama Industries Limited,Microcap,1819.0,2
-MATRIMONY,Matrimony.com Limited,Microcap,520.4,2
-OPTIEMUS,Optiemus Infracom Limited,Microcap,743.65,2
-PCJEWELLER,PC JEWELLER LIMITED,Microcap,14.1,2
-PNBHOUSING,PNB Housing Finance Limited,Smallcap,1131.0,2
-ROLEXRINGS,Rolex Rings Limited,Microcap,184.74,2
-RUBYMILLS,Ruby Mills Ltd.,Microcap,449.65,2
-SATIN,SATIN CREDITCARE NETWORK LIMITED,Microcap,237.7,2
-SOUTHBANK,South Indian Bank Ltd.,Microcap,54.46,2
-SPECIALITY,Speciality Restaurants Limited,Microcap,137.1,2
-SSWL,Steel Strips & Wheels Ltd,Microcap,449.75,2
-SWANDEF,SWAN DEFENCE AND HEAVY INDUSTRIES LIMITED,Microcap,2713.1,2
-TBZ,Tribhovandas Bhimji Zaveri Limited,Microcap,558.6,2
-THEJO,Thejo Engineering Ltd.,Microcap,1995.9,2
-WESTLIFE,WESTLIFE FOODWORLD LIMITED,Microcap,609.4,2
+SEJALLTD,SEJAL GLASS LIMITED,Microcap,871.3,3
+SHREERAMA,Shree Rama Multi-tech Ltd.,Microcap,50.29,3
+SKYGOLD,Sky Gold And Diamonds Limited,Microcap,893.45,3
+SOUTHBANK,South Indian Bank Ltd.,Microcap,54.97,3
+SREEL,Sreeleathers Limited,Microcap,261.0,3
+TANLA,TANLA PLATFORMS LIMITED,Microcap,643.3,3
+UNITEDPOLY,United Polyfab Gujarat Ltd.,Microcap,52.33,3
+WESTLIFE,WESTLIFE FOODWORLD LIMITED,Microcap,619.4,3
+WEWORK,WeWork India Management Limited,Microcap,683.5,3
+WHEELS,WHEELS INDIA LTD,Microcap,2218.7,3
+ZYDUSLIFE,Zydus Lifesciences Limited,Midcap,1188.0,3
+ACMESOLAR,ACME Solar Holdings Limited,Smallcap,404.4,2
+ASKAUTOLTD,ASK Automotive Limited,Microcap,610.6,2
+BLISSGVS,Bliss GVS Pharma Limited,Microcap,639.35,2
+BLSE,BLS E-Services Limited,Microcap,147.66,2
+BOSCH-HCIL,BOSCH HOME COMFORT INDIA LIMITED,Microcap,1709.9,2
+CEIGALL,Ceigall India Limited,Microcap,376.65,2
+CEMPRO,Cemindia Projects Limited,Smallcap,1281.6,2
+DCBBANK,DCB Bank Limited,Microcap,210.65,2
+EMAMIPAP,Emami Paper Mills Ltd.,Microcap,110.0,2
+GALAPREC,Gala Precision Engineering Limited,Microcap,1095.0,2
+GPPL,Gujarat Pipavav Port Limited,Microcap,168.07,2
+GUFICBIO,Gufic BioSciences Ltd.,Microcap,419.4,2
+IGPL,IG Petrochemicals Ltd,Microcap,526.25,2
+INDORAMA,Indo Rama Synthetics (India) Ltd.,Microcap,76.05,2
+IRISDOREME,Iris Clothings Ltd.,Microcap,56.45,2
+KAMATHOTEL,Kamat Hotels (India) ltd.,Microcap,222.39,2
+KINGFA,Kingfa Science & Technology (India) Ltd,Microcap,6073.5,2
+KTKBANK,Karnataka Bank Ltd.,Microcap,321.45,2
+MAHASTEEL,Mahamaya Steel Industries Limited,Microcap,1277.7,2
+MSTCLTD,MSTC Limited,Microcap,646.2,2
+NAZARA,Nazara Technologies Limited,Microcap,388.35,2
+OPTIEMUS,Optiemus Infracom Limited,Microcap,741.4,2
+ORICONENT,Oricon Enterprises Ltd.,Microcap,56.03,2
+RGL,RENAISSANCE GLOBAL LIMITED,Microcap,146.29,2
+RUBYMILLS,Ruby Mills Ltd.,Microcap,437.95,2
+SGMART,SG MART LIMITED,Microcap,803.45,2
+SSWL,Steel Strips & Wheels Ltd,Microcap,439.95,2
+STEELCAS,Steelcast Ltd.,Microcap,354.1,2
+SWANDEF,SWAN DEFENCE AND HEAVY INDUSTRIES LIMITED,Microcap,2719.0,2
+WELENT,Welspun Enterprises Limited,Microcap,679.75,2
+YUKEN,Yuken India Ltd.,Microcap,1046.0,2
